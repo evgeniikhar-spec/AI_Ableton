@@ -1,0 +1,26 @@
+# Ableton Live projects & backups
+*.als
+*.asd
+Backup/
+
+# Generated datasets, maps & trained model weights
+scenes_osc.json
+scenes_cc.json
+osc_map.json
+midi_map.json
+*.pth
+*.pt
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
