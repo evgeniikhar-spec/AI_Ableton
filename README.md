@@ -1,4 +1,5 @@
 # Ableton Live AI Automation Performer (OSC + VAE)
+> **[Русская версия документации (README_RU.md)](README_RU.md)**
 
 A three-stage machine learning pipeline that extracts parameter automation curves directly from Ableton Live project files (`.als`), trains a lightweight Variational Autoencoder (`FastKnobVAE`), and performs real-time generative automation in Ableton Live via **AbletonOSC** (32-bit float precision over UDP, bypassing 7-bit MIDI `0–127` stepping and manual MIDI mapping).
 
