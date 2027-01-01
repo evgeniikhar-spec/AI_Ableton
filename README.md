@@ -70,3 +70,11 @@ Use code with caution.
 2. Press Play in Ableton Live.
 3. Use the GUI controls to adjust pattern change intervals (1–64 bars), toggle Stepped Mode, enable/disable specific tracks, or trigger mutations (Space / 1) and rollbacks (Z / 2).
 
+
+├── extract_cc_osc.py   # .als XML parser, loop slicer, and dataset builder
+├── train_osc.py        # FastKnobVAE training script
+├── play_osc_gui.py     # Real-time OSC performer, auto-calibrator, and Tkinter GUI
+├── osc_map.json        # Generated parameter metadata & OSC addresses (after Step 1)
+├── scenes_osc.json     # Normalized [N x Channels x 96] training tensor (after Step 1)
+└── multi_cc_vae.pth    # Trained PyTorch model weights (after Step 2)
+
